@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1051701129265",
+    "project_id": "proj44-9c3a0",
+    "storage_bucket": "proj44-9c3a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051701129265:android:2ed74fe83749de0588e510",
+        "android_client_info": {
+          "package_name": "com.konekutira"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1051701129265-frit0jr3dcvrguatiiptpjrbb2u5tm29.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbFpLqYQoZvoZXJprxq5Na_jQBoR9PV0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1051701129265-frit0jr3dcvrguatiiptpjrbb2u5tm29.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

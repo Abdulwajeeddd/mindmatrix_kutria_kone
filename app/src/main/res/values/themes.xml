@@ -1,0 +1,19 @@
+<!--
+    This app uses Jetpack Compose + Material 3 exclusively.
+    All theming is handled in Kotlin via KutiraKoneTheme (MaterialTheme).
+    This XML theme is only the launch shell required by the Android system.
+-->
+<resources>
+    <!--
+        Parent: android:Theme.Material.Light.NoActionBar
+        This is built into the Android platform (API 21+) — requires NO external library.
+        Since minSdk = 26, this is always available.
+    -->
+    <style name="Theme.KutiraKone" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background_launch</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

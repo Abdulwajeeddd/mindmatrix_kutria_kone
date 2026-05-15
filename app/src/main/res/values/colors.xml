@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimal color set for XML theme shell only. -->
+    <!-- All app colors are defined in core/ui/theme/Color.kt (Compose) -->
+    <color name="background_launch">#FFF8F0</color><!-- Warm white — matches Compose theme background -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

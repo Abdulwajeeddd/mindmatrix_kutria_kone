@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="upload_scrap"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_add"
+        android:shortcutShortLabel="@string/shortcut_upload_short"
+        android:shortcutLongLabel="@string/shortcut_upload_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.kutirakone"
+            android:targetClass="com.kutirakone.MainActivity"
+            android:data="kutirakone://upload" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="find_near_me"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:shortcutShortLabel="@string/shortcut_map_short"
+        android:shortcutLongLabel="@string/shortcut_map_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.kutirakone"
+            android:targetClass="com.kutirakone.MainActivity"
+            android:data="kutirakone://map" />
+    </shortcut>
+</shortcuts>

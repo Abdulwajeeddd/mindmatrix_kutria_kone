@@ -1,0 +1,7 @@
+﻿<resources>
+    <string name="app_name">KutiraKone</string>
+    <string name="shortcut_upload_short">List a Scrap</string>
+    <string name="shortcut_upload_long">List a new fabric scrap</string>
+    <string name="shortcut_map_short">Find Near Me</string>
+    <string name="shortcut_map_long">Find fabrics near you</string>
+</resources>
